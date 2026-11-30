@@ -29,6 +29,7 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 <a href="https://github.com/nao1215/sqlode"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__sqlode.svg"><img src="cards/light/nao1215__sqlode.svg" width="400" alt="nao1215/sqlode"></picture></a>
 
 <a href="https://github.com/nao1215/gozen"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__gozen.svg"><img src="cards/light/nao1215__gozen.svg" width="400" alt="nao1215/gozen"></picture></a>
+<a href="https://github.com/nao1215/gomagi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__gomagi.svg"><img src="cards/light/nao1215__gomagi.svg" width="400" alt="nao1215/gomagi"></picture></a>
 
 ---
 
@@ -84,6 +85,8 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 
 <a href="https://github.com/nao1215/setup-gozen"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-gozen.svg"><img src="cards/light/nao1215__setup-gozen.svg" width="400" alt="nao1215/setup-gozen"></picture></a>
 <a href="https://github.com/nao1215/setup-himorime"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-himorime.svg"><img src="cards/light/nao1215__setup-himorime.svg" width="400" alt="nao1215/setup-himorime"></picture></a>
+
+<a href="https://github.com/nao1215/setup-gomagi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-gomagi.svg"><img src="cards/light/nao1215__setup-gomagi.svg" width="400" alt="nao1215/setup-gomagi"></picture></a>
 
 </details>
 
