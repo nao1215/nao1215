@@ -60,6 +60,8 @@ sections:
         by Ebitengine.
       featured: true
       awesome: sedyh/awesome-ebitengine
+    - name: gomagi
+      description: Fast mutation testing for Go, built to run on every pull request.
 - summary: More projects
   groups:
   - title: More projects
@@ -140,3 +142,5 @@ sections:
       description: Install the gozen CLI at the version in your go.mod.
     - name: setup-himorime
       description: Install the himorime CLI from prebuilt release binaries.
+    - name: setup-gomagi
+      description: Install the gomagi CLI from prebuilt release binaries.
