@@ -62,10 +62,10 @@ sections:
       awesome: sedyh/awesome-ebitengine
     - name: gomagi
       description: Fast mutation testing for Go, built to run on every pull request.
+      featured: true
     - name: rosier
       description: Fast viewer for huge folders of pictures and videos. Watch up to four at once. Linux, Windows
         and macOS.
-      featured: true
 - summary: More projects
   groups:
   - title: More projects
