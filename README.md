@@ -90,6 +90,7 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 <a href="https://github.com/nao1215/setup-himorime"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-himorime.svg"><img src="cards/light/nao1215__setup-himorime.svg" width="400" alt="nao1215/setup-himorime"></picture></a>
 
 <a href="https://github.com/nao1215/setup-gomagi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-gomagi.svg"><img src="cards/light/nao1215__setup-gomagi.svg" width="400" alt="nao1215/setup-gomagi"></picture></a>
+<a href="https://github.com/nao1215/setup-kago"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-kago.svg"><img src="cards/light/nao1215__setup-kago.svg" width="400" alt="nao1215/setup-kago"></picture></a>
 
 </details>
 
