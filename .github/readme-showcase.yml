@@ -150,3 +150,5 @@ sections:
       description: Install the himorime CLI from prebuilt release binaries.
     - name: setup-gomagi
       description: Install the gomagi CLI from prebuilt release binaries.
+    - name: setup-kago
+      description: Install the kago CLI and the headless compositor it runs applications in.
