@@ -68,6 +68,9 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 <a href="https://github.com/nao1215/himorime"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__himorime.svg"><img src="cards/light/nao1215__himorime.svg" width="400" alt="nao1215/himorime"></picture></a>
 <a href="https://github.com/nao1215/multipartkit"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__multipartkit.svg"><img src="cards/light/nao1215__multipartkit.svg" width="400" alt="nao1215/multipartkit"></picture></a>
 
+<a href="https://github.com/nao1215/setup-atago"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-atago.svg"><img src="cards/light/nao1215__setup-atago.svg" width="400" alt="nao1215/setup-atago"></picture></a>
+<a href="https://github.com/nao1215/setup-ebitengine"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-ebitengine.svg"><img src="cards/light/nao1215__setup-ebitengine.svg" width="400" alt="nao1215/setup-ebitengine"></picture></a>
+
 <a href="https://github.com/nao1215/ssevents"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__ssevents.svg"><img src="cards/light/nao1215__ssevents.svg" width="400" alt="nao1215/ssevents"></picture></a>
 <a href="https://github.com/nao1215/block"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__block.svg"><img src="cards/light/nao1215__block.svg" width="400" alt="nao1215/block"></picture></a>
 
@@ -75,10 +78,18 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 <a href="https://github.com/nao1215/action-readme-showcase"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__action-readme-showcase.svg"><img src="cards/light/nao1215__action-readme-showcase.svg" width="400" alt="nao1215/action-readme-showcase"></picture></a>
 
 <a href="https://github.com/nao1215/rabbitrun"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__rabbitrun.svg"><img src="cards/light/nao1215__rabbitrun.svg" width="400" alt="nao1215/rabbitrun"></picture></a>
-<a href="https://github.com/nao1215/sparklinekit"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__sparklinekit.svg"><img src="cards/light/nao1215__sparklinekit.svg" width="400" alt="nao1215/sparklinekit"></picture></a>
+<a href="https://github.com/nao1215/setup-iso8583tool"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-iso8583tool.svg"><img src="cards/light/nao1215__setup-iso8583tool.svg" width="400" alt="nao1215/setup-iso8583tool"></picture></a>
 
+<a href="https://github.com/nao1215/sparklinekit"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__sparklinekit.svg"><img src="cards/light/nao1215__sparklinekit.svg" width="400" alt="nao1215/sparklinekit"></picture></a>
 <a href="https://github.com/nao1215/succubus-live"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__succubus-live.svg"><img src="cards/light/nao1215__succubus-live.svg" width="400" alt="nao1215/succubus-live"></picture></a>
+
 <a href="https://github.com/nao1215/lottery6"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__lottery6.svg"><img src="cards/light/nao1215__lottery6.svg" width="400" alt="nao1215/lottery6"></picture></a>
+<a href="https://github.com/nao1215/setup-block"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-block.svg"><img src="cards/light/nao1215__setup-block.svg" width="400" alt="nao1215/setup-block"></picture></a>
+
+<a href="https://github.com/nao1215/setup-gozen"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-gozen.svg"><img src="cards/light/nao1215__setup-gozen.svg" width="400" alt="nao1215/setup-gozen"></picture></a>
+<a href="https://github.com/nao1215/setup-himorime"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-himorime.svg"><img src="cards/light/nao1215__setup-himorime.svg" width="400" alt="nao1215/setup-himorime"></picture></a>
+
+<a href="https://github.com/nao1215/setup-gomagi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__setup-gomagi.svg"><img src="cards/light/nao1215__setup-gomagi.svg" width="400" alt="nao1215/setup-gomagi"></picture></a>
 
 </details>
 
