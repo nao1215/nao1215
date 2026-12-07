@@ -11,7 +11,6 @@ sections:
     - name: filesql
       description: Load CSV, TSV, LTSV, JSON, JSONL, Parquet, Excel, ACH, and Fedwire files (including compressed
         ones) into SQLite and query them through `database/sql`.
-      featured: true
       awesome: avelino/awesome-go
     - name: sqly
       description: Interactive shell that runs SQL against CSV, JSON, Parquet, Excel, and other files, with JOINs
@@ -47,7 +46,6 @@ sections:
     - name: social-terminal-clients
       description: Unofficial terminal clients for Bluesky (bsky) and Misskey (msky) that show pictures and
         videos right in the terminal (kitty graphics, sixel, iTerm2)
-      featured: true
     - name: embargo
       description: Detect and mask personal data, payment data, and secrets in text and logs. Zero dependencies.
       featured: true
@@ -66,6 +64,10 @@ sections:
     - name: rosier
       description: Fast viewer for huge folders of pictures and videos. Watch up to four at once. Linux, Windows
         and macOS.
+      featured: true
+    - name: kago
+      description: 'GUI regression tests from plain YAML: replay input, compare screens, measure latency.'
+      featured: true
 - summary: More projects
   groups:
   - title: More projects
