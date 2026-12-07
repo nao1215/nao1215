@@ -111,10 +111,6 @@ sections:
         time, and memory.'
     - name: multipartkit
       description: Parse and build multipart bodies such as file uploads.
-    - name: setup-atago
-      description: Install the atago CLI from prebuilt release binaries.
-    - name: setup-ebitengine
-      description: Install the system libraries Ebitengine needs to build and test.
     - name: ssevents
       description: Build and parse Server-Sent Events.
     - name: block
@@ -127,8 +123,6 @@ sections:
       description: Draw repository cards and a star history graph as SVG and list them in your README.
     - name: rabbitrun
       description: A runner game with anime girls for Windows, macOS, and Linux
-    - name: setup-iso8583tool
-      description: Install the iso8583tool CLI from prebuilt release binaries.
     - name: sparklinekit
       description: Draw sparklines as terminal text, SVG, or PNG.
     - name: succubus-live
@@ -142,11 +136,3 @@ sections:
         color: '#ff5c8a'
       description: A 6-of-43 number lottery played on a phone, with a gyaru who spends her friend's money, for web
         browsers, Windows, macOS, and Linux
-    - name: setup-block
-      description: Install the block CLI and restore its toolchain cache.
-    - name: setup-gozen
-      description: Install the gozen CLI at the version in your go.mod.
-    - name: setup-himorime
-      description: Install the himorime CLI from prebuilt release binaries.
-    - name: setup-gomagi
-      description: Install the gomagi CLI from prebuilt release binaries.
