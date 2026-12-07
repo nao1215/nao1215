@@ -32,6 +32,7 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 <a href="https://github.com/nao1215/gomagi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__gomagi.svg"><img src="cards/light/nao1215__gomagi.svg" width="400" alt="nao1215/gomagi"></picture></a>
 
 <a href="https://github.com/nao1215/rosier"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__rosier.svg"><img src="cards/light/nao1215__rosier.svg" width="400" alt="nao1215/rosier"></picture></a>
+<a href="https://github.com/nao1215/kago"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__kago.svg"><img src="cards/light/nao1215__kago.svg" width="400" alt="nao1215/kago"></picture></a>
 
 ---
 
