@@ -6,18 +6,15 @@ sections:
     - name: gup
       description: Update binaries installed with `go install` in parallel, and move the same toolset to another
         machine via export/import.
-      featured: true
       awesome: avelino/awesome-go
     - name: markdown
       description: Build Markdown and Mermaid diagrams from Go code. Stable API since v1.
-      featured: true
       awesome: avelino/awesome-go
   - title: Query files with SQL
     repos:
     - name: sqly
       description: Interactive shell that runs SQL against CSV, JSON, Parquet, Excel, and other files, with JOINs
         across formats and write-back.
-      featured: true
       awesome: avelino/awesome-go
     - name: filesql
       description: Load CSV, TSV, LTSV, JSON, JSONL, Parquet, Excel, ACH, and Fedwire files (including compressed
@@ -28,19 +25,16 @@ sections:
     - name: atago
       description: 'Test CLI behavior from plain YAML: exit codes, output, files, snapshots, and interactive terminals
         (PTY/TUI).'
-      featured: true
     - name: himorime
       description: 'Performance budgets and regression checks for CLIs from plain YAML: latency, throughput, CPU
         time, and memory.'
     - name: kago
       description: 'GUI regression tests from plain YAML: replay input, compare screens, measure latency.'
-      featured: true
     - name: gomagi
       description: Fast mutation testing for Go, built to run on every pull request.
       featured: true
     - name: embargo
       description: Mask secrets and personal data in Go logs, and fail tests when one leaks into output.
-      featured: true
       awesome: avelino/awesome-go
   - title: Apps
     repos:
@@ -51,7 +45,6 @@ sections:
     - name: gozen
       description: Create 2D RPGs, visual novels and strategy games with YAML and a CLI. No coding required. Powered
         by Ebitengine.
-      featured: true
       awesome: sedyh/awesome-ebitengine
     - name: social-terminal-clients
       description: Unofficial terminal clients for Bluesky (bsky), Misskey (msky), Mastodon (mstdn) and Nostr (nstr)
