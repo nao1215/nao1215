@@ -1,98 +1,118 @@
 owner: nao1215
 sections:
 - groups:
-  - title: Projects
+  - title: Query files with SQL
     repos:
-    - name: gup
-      description: Update binaries installed with `go install` in parallel, and move the same toolset to another
-        machine via export/import.
+    - name: sqly
+      description: Interactive shell that runs SQL against CSV, JSON, Parquet, Excel, and other files, with JOINs
+        across formats and write-back.
       featured: true
       awesome: avelino/awesome-go
     - name: filesql
       description: Load CSV, TSV, LTSV, JSON, JSONL, Parquet, Excel, ACH, and Fedwire files (including compressed
         ones) into SQLite and query them through `database/sql`.
       awesome: avelino/awesome-go
-    - name: sqly
-      description: Interactive shell that runs SQL against CSV, JSON, Parquet, Excel, and other files, with JOINs
-        across formats and write-back.
+  - title: Test and measure your software
+    repos:
+    - name: atago
+      description: 'Test CLI behavior from plain YAML: exit codes, output, files, snapshots, and interactive terminals
+        (PTY/TUI).'
+      featured: true
+    - name: himorime
+      description: 'Performance budgets and regression checks for CLIs from plain YAML: latency, throughput, CPU
+        time, and memory.'
+    - name: kago
+      description: 'GUI regression tests from plain YAML: replay input, compare screens, measure latency.'
+      featured: true
+    - name: gomagi
+      description: Fast mutation testing for Go, built to run on every pull request.
+      featured: true
+    - name: embargo
+      description: Mask secrets and personal data in Go logs, and fail tests when one leaks into output.
+      featured: true
+      awesome: avelino/awesome-go
+  - title: Go tools and libraries
+    repos:
+    - name: gup
+      description: Update binaries installed with `go install` in parallel, and move the same toolset to another
+        machine via export/import.
       featured: true
       awesome: avelino/awesome-go
     - name: markdown
       description: Build Markdown and Mermaid diagrams from Go code. Stable API since v1.
       featured: true
       awesome: avelino/awesome-go
-    - name: onionscan
-      description: Investigate Tor onion services for misconfigurations and information leaks.
-    - name: omokage
-      description: Measure how closely a text matches a learned author's style. Japanese and English, runs locally.
-    - name: atago
-      description: 'Test CLI behavior from plain YAML: exit codes, output, files, snapshots, and interactive terminals
-        (PTY/TUI).'
+  - title: Apps
+    repos:
+    - name: rosier
+      description: Fast viewer for huge folders of pictures and videos. Watch up to four at once. Linux, Windows
+        and macOS.
       featured: true
-    - name: jose
-      description: Generate keys (JWK), sign and verify (JWS), and encrypt and decrypt (JWE) from the shell.
-    - name: oaspec
-      description: Generate typed server stubs and client SDKs from OpenAPI 3.x specifications.
-    - name: qrkit
-      description: Generate QR codes and render them to the terminal, SVG, or PNG.
-    - name: truss
-      description: Image toolkit for CLI, HTTP, and WASM with signed URLs, SSRF protection, and AVIF, WebP, and
-        SVG support.
-    - name: geokit
-      description: 'Geographic math: haversine distance, bearing, geohash, polyline, Web Mercator, and bounding
-        boxes.'
-    - name: metamon
-      description: Property-based and metamorphic testing library.
-    - name: social-terminal-clients
-      description: Unofficial terminal clients for Bluesky (bsky), Misskey (msky), Mastodon (mstdn) and Nostr
-        (nstr) that show pictures and videos right in the terminal (kitty graphics, sixel, iTerm2)
-      awesome: aljazceru/awesome-nostr
-    - name: embargo
-      description: Detect and mask personal data, payment data, and secrets in text and logs. Zero dependencies.
-      featured: true
-      awesome: avelino/awesome-go
-    - name: sqlode
-      description: Generate type-safe code from SQL schemas and queries, sqlc-style, for PostgreSQL, MySQL, and
-        SQLite.
     - name: gozen
       description: Create 2D RPGs, visual novels and strategy games with YAML and a CLI. No coding required. Powered
         by Ebitengine.
       featured: true
       awesome: sedyh/awesome-ebitengine
-    - name: gomagi
-      description: Fast mutation testing for Go, built to run on every pull request.
-      featured: true
-    - name: rosier
-      description: Fast viewer for huge folders of pictures and videos. Watch up to four at once. Linux, Windows
-        and macOS.
-      featured: true
-    - name: kago
-      description: 'GUI regression tests from plain YAML: replay input, compare screens, measure latency.'
-      featured: true
-- summary: More projects
+    - name: social-terminal-clients
+      description: Unofficial terminal clients for Bluesky (bsky), Misskey (msky), Mastodon (mstdn) and Nostr (nstr)
+        that show pictures and videos right in the terminal (kitty graphics, sixel, iTerm2)
+      awesome: aljazceru/awesome-nostr
+- summary: Security and privacy
   groups:
-  - title: More projects
+  - title: Security and privacy
     repos:
-    - name: mimixbox
-      description: BusyBox-inspired toolbox for Linux, with many commands in a single binary.
-    - name: jsonize
-      description: Make JSON from command output, files, and arguments for the next command in a pipeline (`jz`).
-    - name: prompt
-      description: Interactive prompt and REPL library with completion and history, aiming to succeed go-prompt.
-    - name: horcrux
-      description: Split files into encrypted fragments and restore them, for Node.js and React Native.
-    - name: imaging
-      description: Image processing (resize, crop, rotate, blur, and more). Maintained fork of disintegration/imaging.
+    - name: onionscan
+      description: Investigate Tor onion services for misconfigurations and information leaks.
+    - name: jose
+      description: Generate keys (JWK), sign and verify (JWS), and encrypt and decrypt (JWE) from the shell.
     - name: tornago
       description: Tor client and server library for Go.
-    - name: iso8583tool
-      description: Debug and inspect ISO 8583 payment messages from the command line.
+    - name: horcrux
+      description: Split files into encrypted fragments and restore them, for Node.js and React Native.
     - name: mobilepkg
       description: 'Inspect APK, XAPK, APKS, AAB, and IPA files without SDKs: metadata, signing info, diffs, and
         security findings.'
+- summary: More CLI tools and libraries
+  groups:
+  - title: More CLI tools and libraries
+    repos:
+    - name: jsonize
+      description: Make JSON from command output, files, and arguments for the next command in a pipeline (`jz`).
+    - name: truss
+      description: Image toolkit for CLI, HTTP, and WASM with signed URLs, SSRF protection, and AVIF, WebP, and
+        SVG support.
+    - name: omokage
+      description: Measure how closely a text matches a learned author's style. Japanese and English, runs locally.
+    - name: mimixbox
+      description: BusyBox-inspired toolbox for Linux, with many commands in a single binary.
+    - name: iso8583tool
+      description: Debug and inspect ISO 8583 payment messages from the command line.
     - name: career
       description: Generate a Japanese resume (rirekisho / shokumu keirekisho) and an English CV as PDF from a single
         YAML file.
+    - name: block
+      description: Pin the CLI versions used in blockchain development with a lock file, so developers and CI use
+        the same tools.
+    - name: prompt
+      description: Interactive prompt and REPL library with completion and history, aiming to succeed go-prompt.
+    - name: imaging
+      description: Image processing (resize, crop, rotate, blur, and more). Maintained fork of disintegration/imaging.
+- summary: Gleam packages
+  groups:
+  - title: Gleam packages
+    repos:
+    - name: oaspec
+      description: Generate typed server stubs and client SDKs from OpenAPI 3.x specifications.
+    - name: sqlode
+      description: Generate type-safe code from SQL schemas and queries, sqlc-style, for PostgreSQL, MySQL, and
+        SQLite.
+    - name: qrkit
+      description: Generate QR codes and render them to the terminal, SVG, or PNG.
+    - name: geokit
+      description: 'Geographic math: haversine distance, bearing, geohash, polyline, Web Mercator, and bounding
+        boxes.'
+    - name: metamon
+      description: Property-based and metamorphic testing library.
     - name: dataprep
       description: Compose preprocessing and validation from small, typed building blocks.
     - name: datastream
@@ -107,31 +127,21 @@ sections:
       description: MIME type lookup by extension and file type detection by magic number.
     - name: yabase
       description: One type-safe API for Base64, Base32, and other binary-to-text encodings.
-    - name: himorime
-      description: 'Performance budgets and regression checks for CLIs from plain YAML: latency, throughput, CPU
-        time, and memory.'
     - name: multipartkit
       description: Parse and build multipart bodies such as file uploads.
-    - name: setup-atago
-      description: Install the atago CLI from prebuilt release binaries.
-    - name: setup-ebitengine
-      description: Install the system libraries Ebitengine needs to build and test.
     - name: ssevents
       description: Build and parse Server-Sent Events.
-    - name: block
-      description: Pin the CLI versions used in blockchain development with a lock file, so developers and CI use
-        the same tools.
     - name: packkit
       description: Compression (gzip, zstd, xz, and more) and archives (tar, zip, 7z, and more) with no runtime
         dependencies.
-    - name: action-readme-showcase
-      description: Draw repository cards and a star history graph as SVG and list them in your README.
-    - name: rabbitrun
-      description: A runner game with anime girls for Windows, macOS, and Linux
-    - name: setup-iso8583tool
-      description: Install the iso8583tool CLI from prebuilt release binaries.
     - name: sparklinekit
       description: Draw sparklines as terminal text, SVG, or PNG.
+- summary: Games made with gozen
+  groups:
+  - title: Games made with gozen
+    repos:
+    - name: rabbitrun
+      description: A runner game with anime girls for Windows, macOS, and Linux
     - name: succubus-live
       language:
         name: gozen
@@ -143,13 +153,25 @@ sections:
         color: '#ff5c8a'
       description: A 6-of-43 number lottery played on a phone, with a gyaru who spends her friend's money, for web
         browsers, Windows, macOS, and Linux
-    - name: setup-block
-      description: Install the block CLI and restore its toolchain cache.
-    - name: setup-gozen
-      description: Install the gozen CLI at the version in your go.mod.
+- summary: GitHub Actions
+  groups:
+  - title: GitHub Actions
+    repos:
+    - name: action-readme-showcase
+      description: Draw repository cards and a star history graph as SVG and list them in your README.
+    - name: setup-atago
+      description: Install the atago CLI from prebuilt release binaries.
     - name: setup-himorime
       description: Install the himorime CLI from prebuilt release binaries.
-    - name: setup-gomagi
-      description: Install the gomagi CLI from prebuilt release binaries.
     - name: setup-kago
       description: Install the kago CLI and the headless compositor it runs applications in.
+    - name: setup-gomagi
+      description: Install the gomagi CLI from prebuilt release binaries.
+    - name: setup-gozen
+      description: Install the gozen CLI at the version in your go.mod.
+    - name: setup-ebitengine
+      description: Install the system libraries Ebitengine needs to build and test.
+    - name: setup-block
+      description: Install the block CLI and restore its toolchain cache.
+    - name: setup-iso8583tool
+      description: Install the iso8583tool CLI from prebuilt release binaries.
