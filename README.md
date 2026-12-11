@@ -2,6 +2,11 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 
 <!-- showcase:start -->
 
+### Go tools and libraries
+
+<a href="https://github.com/nao1215/gup"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__gup.svg"><img src="cards/light/nao1215__gup.svg" width="400" alt="nao1215/gup"></picture></a>
+<a href="https://github.com/nao1215/markdown"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__markdown.svg"><img src="cards/light/nao1215__markdown.svg" width="400" alt="nao1215/markdown"></picture></a>
+
 ### Query files with SQL
 
 <a href="https://github.com/nao1215/sqly"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__sqly.svg"><img src="cards/light/nao1215__sqly.svg" width="400" alt="nao1215/sqly"></picture></a>
@@ -16,11 +21,6 @@ The project cards list only projects I actively maintain. Archived and unmaintai
 <a href="https://github.com/nao1215/gomagi"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__gomagi.svg"><img src="cards/light/nao1215__gomagi.svg" width="400" alt="nao1215/gomagi"></picture></a>
 
 <a href="https://github.com/nao1215/embargo"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__embargo.svg"><img src="cards/light/nao1215__embargo.svg" width="400" alt="nao1215/embargo"></picture></a>
-
-### Go tools and libraries
-
-<a href="https://github.com/nao1215/gup"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__gup.svg"><img src="cards/light/nao1215__gup.svg" width="400" alt="nao1215/gup"></picture></a>
-<a href="https://github.com/nao1215/markdown"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/dark/nao1215__markdown.svg"><img src="cards/light/nao1215__markdown.svg" width="400" alt="nao1215/markdown"></picture></a>
 
 ### Apps
 
