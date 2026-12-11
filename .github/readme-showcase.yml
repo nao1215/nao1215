@@ -25,6 +25,7 @@ sections:
     - name: atago
       description: 'Test CLI behavior from plain YAML: exit codes, output, files, snapshots, and interactive terminals
         (PTY/TUI).'
+      awesome: avelino/awesome-go
     - name: himorime
       description: 'Performance budgets and regression checks for CLIs from plain YAML: latency, throughput, CPU
         time, and memory.'
