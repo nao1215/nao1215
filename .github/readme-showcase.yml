@@ -1,6 +1,17 @@
 owner: nao1215
 sections:
 - groups:
+  - title: Go tools and libraries
+    repos:
+    - name: gup
+      description: Update binaries installed with `go install` in parallel, and move the same toolset to another
+        machine via export/import.
+      featured: true
+      awesome: avelino/awesome-go
+    - name: markdown
+      description: Build Markdown and Mermaid diagrams from Go code. Stable API since v1.
+      featured: true
+      awesome: avelino/awesome-go
   - title: Query files with SQL
     repos:
     - name: sqly
@@ -29,17 +40,6 @@ sections:
       featured: true
     - name: embargo
       description: Mask secrets and personal data in Go logs, and fail tests when one leaks into output.
-      featured: true
-      awesome: avelino/awesome-go
-  - title: Go tools and libraries
-    repos:
-    - name: gup
-      description: Update binaries installed with `go install` in parallel, and move the same toolset to another
-        machine via export/import.
-      featured: true
-      awesome: avelino/awesome-go
-    - name: markdown
-      description: Build Markdown and Mermaid diagrams from Go code. Stable API since v1.
       featured: true
       awesome: avelino/awesome-go
   - title: Apps
