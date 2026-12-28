@@ -43,6 +43,7 @@ sections:
       description: Fast viewer for huge folders of pictures and videos. Watch up to four at once. Linux, Windows
         and macOS.
       featured: true
+      awesome: serhii-londar/open-source-mac-os-apps
     - name: gozen
       description: Create 2D RPGs, visual novels and strategy games with YAML and a CLI. No coding required. Powered
         by Ebitengine.
